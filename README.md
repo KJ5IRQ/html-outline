@@ -1,6 +1,6 @@
 # html-outline
 
-A dependency-free, read-only CLI that extracts normalized HTML headings and sorted anchor targets.
+A dependency-free, read-only CLI that extracts normalized HTML headings and a sorted, de-duplicated anchor-target inventory.
 
 ```sh
 python3 -m pip install .

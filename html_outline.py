@@ -43,7 +43,7 @@ def extract(source: TextIO) -> dict[str, Any]:
     for chunk in iter(lambda: source.read(65536), ""):
         parser.feed(chunk)
     parser.close()
-    return {"headings": parser.headings, "links": sorted(parser.links)}
+    return {"headings": parser.headings, "links": sorted(set(parser.links))}
 
 
 def render(result: dict[str, Any], output_format: str) -> str:

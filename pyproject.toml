@@ -6,7 +6,8 @@ name = "html-outline"
 version = "0.1.0"
 description = "A dependency-free HTML heading and link extractor"
 readme = "README.md"
-requires-python = ">=3.10"
+license = {text = "MIT"}
+requires-python = ">=3.11"
 [project.scripts]
 html-outline = "html_outline:main"
 [tool.setuptools]

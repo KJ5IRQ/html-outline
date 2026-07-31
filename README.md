@@ -2,6 +2,8 @@
 
 A dependency-free, read-only CLI that extracts normalized HTML headings and a sorted, de-duplicated anchor-target inventory.
 
+Requires Python 3.11 or later.
+
 ```sh
 python3 -m pip install .
 html-outline page.html
